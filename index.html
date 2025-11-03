@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +8,7 @@
     <link rel="stylesheet" href="style.css">
 
 </head>
+
 <body>
     <div class="container">
         <div class="calculadora">
@@ -15,18 +17,24 @@
             <input type="number" id="num1" placeholder="Digite um número:">
             <input type="number" id="num2" placeholder="Digite um número:">
             <div class="botoes">
-            <button onclick="calc('+')">+</button>
-            <button onclick="calc('-')">-</button>
-            <button onclick="calc('*')">*</button>
-            <button onclick="calc('/')">/</button>
+                <button onclick="calc('+')">+</button>
+                <button onclick="calc('-')">-</button>
+                <button onclick="calc('*')">*</button>
+                <button onclick="calc('/')">/</button>
             </div>
-            <input id="output" readonly>
+            <input id="output" readonly placeholder="0.0">
+
         </div>
         <div class="historico">
-            <h2>Histórico:</h2>
+            <h2>Histórico</h2>
+            <h4>Últimas 10 operações:</h4>
+            <div id="historico">
+
+            </div>
         </div>
     </div>
 
     <script src="javascript.js"></script>
 </body>
+
 </html>

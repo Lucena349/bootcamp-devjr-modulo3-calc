@@ -14,7 +14,7 @@ body{
 }
 
 .calculadora{
-    width: 300px;
+    width: 70%;
     background-color: white;
     display: flex;
     flex-direction: column;
@@ -26,8 +26,8 @@ body{
 }
 
 .historico{
-    width: 400px;
-    height: 372px;
+    width: 70%;
+    height: 354px;
     color: white;
     background-color: black;
     display: flex;
@@ -68,6 +68,10 @@ input[type=number]:focus{
     outline: none;
     box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.3);
     border: 1px solid #74d0ff;
+}
 
+h4{
+    margin-top: -18px;
+    margin-left: -100px; 
 }
 
